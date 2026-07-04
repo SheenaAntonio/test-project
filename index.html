@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JP Training Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <a class="brand-nav" href="index.html">JP Training</a>
+      <nav class="top-actions">
+        <a href="login.html" class="top-action" data-i18n="tabLogin">Log In</a>
+        <a href="signup.html" class="top-action" data-i18n="tabSignup">Sign Up</a>
+      </nav>
+    </header>
+
+    <div class="page-shell">
+      <section class="panel hero-panel">
+        <div class="lang-switcher hero-lang">
+          <label for="languageSelect" data-i18n="languageLabel">Language / 言語</label>
+          <select id="languageSelect">
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+          </select>
+        </div>
+
+        <div class="brand">JP Training</div>
+        <h1 data-i18n="heroTitle">Student Portal</h1>
+        <p data-i18n="heroDescription">Access your courses, timetable, assignments, and progress reports in one place.</p>
+        <ul>
+          <li data-i18n="feature1">Live class schedule</li>
+          <li data-i18n="feature2">Learning progress tracking</li>
+          <li data-i18n="feature3">Announcements and deadlines</li>
+        </ul>
+      </section>
+
+      <section class="panel form-panel">
+        <div class="auth-links">
+          <a href="login.html" class="auth-link" data-i18n="tabLogin">Log In</a>
+          <a href="signup.html" class="auth-link" data-i18n="tabSignup">Sign Up</a>
+        </div>
+
+        <h2 data-i18n="welcomeTitle">Welcome to JP Training</h2>
+        <p data-i18n="welcomeSubtitle">Choose a path to continue to your student portal.</p>
+
+        <div class="choice-card">
+          <a href="login.html" class="choice-link">
+            <h3 data-i18n="choiceLoginTitle">Existing Student</h3>
+            <p data-i18n="choiceLoginText">Log in to your account and continue learning.</p>
+          </a>
+          <a href="signup.html" class="choice-link">
+            <h3 data-i18n="choiceSignupTitle">New Student</h3>
+            <p data-i18n="choiceSignupText">Create an account and join the portal.</p>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
